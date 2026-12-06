@@ -77,7 +77,7 @@ UX research, design systems and prototyping, automated testing, and long-term su
 
 ## How we work
 
-| | |
+| Stage | What happens |
 |---|---|
 | **1. Discover** | We start from the business outcome, not the technology. In one or two weeks we map the problem, the data and the risks. |
 | **2. Prove** | A focused, paid pilot puts a working slice in real users' hands fast, so decisions are made on evidence. |
